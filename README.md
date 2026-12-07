@@ -1,5 +1,13 @@
 # sim6809
 
+> **sim6809 has moved into [mc6809-tools](https://github.com/retrotinker/mc6809-tools).**
+> Since mc6809-tools 2.0.0 the simulator is developed there, in its
+> `sim6809/` directory, with this repository's whole history. It is
+> released with mc6809-tools as the `sim6809` package (still under the MIT
+> license), which updates the standalone sim6809 1.3.0. Its tests are now
+> built with mc6809-tools' own `as09`, `ld09` and `objcopy09`. This
+> repository is archived: please send issues and changes to mc6809-tools.
+
 `sim6809` is a headless simulator for the Motorola MC6809 8-bit
 microprocessor. It loads a program in Motorola S-record, Intel HEX or FLEX
 binary format, runs it with no display, and reports the result through
